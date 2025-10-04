@@ -1,0 +1,7 @@
+[
+  { "id": 1, "city": "Delhi", "name": "Delhi Darshan Package - 3 Days" },
+  { "id": 2, "city": "Mumbai", "name": "Mumbai Sightseeing - 2 Days" },
+  { "id": 3, "city": "Bangalore", "name": "Coorg Weekend Tour" },
+  { "id": 4, "city": "Chennai", "name": "Mahabalipuram Beach Tour" },
+  { "id": 5, "city": "Kolkata", "name": "Sundarban Wildlife Package" }
+]

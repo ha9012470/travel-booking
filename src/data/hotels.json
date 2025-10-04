@@ -1,0 +1,7 @@
+[
+  { "id": 1, "city": "Delhi", "name": "Taj Palace Hotel" },
+  { "id": 2, "city": "Mumbai", "name": "The Oberoi" },
+  { "id": 3, "city": "Bangalore", "name": "Leela Palace" },
+  { "id": 4, "city": "Chennai", "name": "ITC Grand Chola" },
+  { "id": 5, "city": "Kolkata", "name": "The Lalit Great Eastern" }
+]

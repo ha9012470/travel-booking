@@ -1,24 +1,25 @@
-import logo from './logo.svg';
-import './App.css';
+import { BrowserRouter as Router, Routes, Route, Link } from "react-router-dom";
+import FlightList from "./components/FlightList";
+import HotelList from "./components/HotelList";
+import PackageList from "./components/PackageList";
+import PaymentPage from "./components/PaymentPage";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Router>
+      <nav style={{ padding: "10px", background: "#f2f2f2" }}>
+        <Link to="/" style={{ marginRight: "15px" }}>Flights</Link>
+        <Link to="/hotels" style={{ marginRight: "15px" }}>Hotels</Link>
+        <Link to="/packages">Packages</Link>
+      </nav>
+
+      <Routes>
+        <Route path="/" element={<FlightList />} />
+        <Route path="/hotels" element={<HotelList />} />
+        <Route path="/packages" element={<PackageList />} />
+        <Route path="/payment" element={<PaymentPage />} />
+      </Routes>
+    </Router>
   );
 }
 

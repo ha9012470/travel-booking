@@ -1,0 +1,7 @@
+[
+  { "id": 1, "city": "Delhi", "name": "IndiGo 6E-203" },
+  { "id": 2, "city": "Mumbai", "name": "Air India AI-101" },
+  { "id": 3, "city": "Bangalore", "name": "SpiceJet SG-456" },
+  { "id": 4, "city": "Chennai", "name": "Vistara UK-789" },
+  { "id": 5, "city": "Kolkata", "name": "GoAir G8-333" }
+]
